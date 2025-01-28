@@ -10,3 +10,4 @@
 
 ### Commit message
 * https://theodorusclarence.com/blog/mindful-commit-message
+* https://hemdan.hashnode.dev/conventional-commits
